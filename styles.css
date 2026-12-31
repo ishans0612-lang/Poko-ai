@@ -162,3 +162,30 @@ input[type=date]{color-scheme:dark;min-height:30px}[data-theme=light] input[type
 .wave{display:block;width:min(560px,92vw);height:90px;margin:14px auto 0;overflow:visible}
 .tag{margin-top:6px;font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--mut)}
 @media (max-height:700px){.wave{height:60px;margin-top:6px}}
+/* ===== Minimal refinement (v3): calm, black, typographic ===== */
+.blob,#stars,.grain{display:none}
+.bg{background:radial-gradient(70% 45% at 50% 105%,rgba(52,245,176,.16),transparent 70%),var(--bg)}
+[data-theme=light] .bg{background:radial-gradient(70% 45% at 50% 105%,rgba(47,191,138,.18),transparent 70%),var(--bg)}
+.card{background:none;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;width:min(360px,100%);padding:10px 4px;gap:18px}
+.card::before{display:none}
+.card .brand{filter:none;margin-bottom:18px}
+.card h1{font-size:clamp(1.9rem,6vw,2.5rem);font-weight:300;letter-spacing:-.03em}
+.sub{margin-bottom:14px}
+.field{background:none;border:0;border-bottom:1px solid var(--glass-b);border-radius:0;padding:0 2px;height:50px}
+.field:focus-within{box-shadow:none;border-bottom-color:var(--em)}
+.tabs{background:none;border:0;border-bottom:1px solid var(--glass-b);border-radius:0;padding:0}
+.tab{height:42px}.tab.on{color:var(--em)}
+.tab-ind{top:auto;bottom:-1px;height:2px;left:0;width:50%;border-radius:2px;background:var(--em);box-shadow:0 0 12px var(--em)}
+.tabs[data-mode=signin] .tab-ind{transform:translateX(100%)}
+.btn{height:52px;border-radius:99px;box-shadow:none;margin-top:6px}
+.btn:hover{box-shadow:0 10px 30px -10px rgba(52,245,176,.7)}
+.halo{inset:-20%;opacity:.7}
+.r2{display:none}
+.orb-wrap{--s:min(34vmin,300px)}
+.hero{margin-top:min(4vh,36px)}
+.hero h2{font-size:clamp(2rem,6.4vw,3.4rem)}
+.hello,.tag{display:none}
+.composer{background:transparent;box-shadow:none;border-color:var(--glass-b)}
+.composer:focus-within{box-shadow:0 0 40px -12px rgba(52,245,176,.4)}
+.chip,.icon-btn{background:none;backdrop-filter:none}
+.msg.user{box-shadow:none}
